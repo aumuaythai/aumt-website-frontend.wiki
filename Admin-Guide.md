@@ -1,5 +1,3 @@
-# Admin Guide
-
 This guide will go over how to use the admin section of aumt.co.nz, tab by tab. Please note these are not set in stone. As the development team continues to implement new features it will be updated regularly. 
 
 ## Trainings
