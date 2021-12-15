@@ -1,4 +1,4 @@
-# Managing User Logins in Firebase
+## Managing User Logins in Firebase
 
 Warning: the sections for bulk importing and deleting users require running and most likely understanding some code.
 
