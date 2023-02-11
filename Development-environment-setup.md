@@ -44,6 +44,10 @@ GENERATE_SOURCEMAP=false
 ```
 6. Run `npm install` to install dependencies
 
+## IMPORTANT NEW STEP!
+Firebase introduced service accounts as an additional security layer. In firebase dashboard goto project settings > service accounts. Generate a new private key and paste the json into a file named `serviceAccountKey.json`. Renaming it that way is important as you want git to ignore the file or risk exposing our private key to the build. Generate a new private key for each local setup.
+
+
 ## Develop
 
 Run `npm start` to start the app in the development mode.
